@@ -1,0 +1,6 @@
+{
+  "name": "netallocation.com",
+  "description": "Public official office, constituency, and civic venue locator powered by Google Maps Platform and real-time grounded search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
